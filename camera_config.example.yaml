@@ -1,0 +1,13 @@
+version: 1
+cameras:
+  global:
+    serial: REPLACE_WITH_GLOBAL_SERIAL
+    model: Intel RealSense D405
+  wrist:
+    serial: REPLACE_WITH_WRIST_SERIAL
+    model: Intel RealSense D405
+color:
+  width: 640
+  height: 480
+  fps: 30
+  format: bgr8

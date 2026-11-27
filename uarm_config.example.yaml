@@ -1,0 +1,53 @@
+# Example only: calibrate IDs, signs, scale and port for your own device.
+version: 1
+device:
+  port: /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0
+  baud: 115200
+angle_display:
+  provisional_deg_per_unit: 0.135
+axes:
+- axis: 1
+  servo_id: 0
+  fr3_sign: 1
+  rad_per_unit: 0.002356194490192345
+  zero_raw: null
+  calibration_status: unconfirmed
+- axis: 2
+  servo_id: 1
+  fr3_sign: 1
+  rad_per_unit: 0.002356194490192345
+  zero_raw: null
+  calibration_status: unconfirmed
+- axis: 3
+  servo_id: 2
+  fr3_sign: 1
+  rad_per_unit: 0.002356194490192345
+  zero_raw: null
+  calibration_status: unconfirmed
+- axis: 4
+  servo_id: 3
+  fr3_sign: -1
+  rad_per_unit: 0.002356194490192345
+  zero_raw: null
+  calibration_status: unconfirmed
+- axis: 5
+  servo_id: 4
+  fr3_sign: 1
+  rad_per_unit: 0.002356194490192345
+  zero_raw: null
+  calibration_status: unconfirmed
+- axis: 6
+  servo_id: 5
+  fr3_sign: 1
+  rad_per_unit: 0.002356194490192345
+  zero_raw: null
+  calibration_status: unconfirmed
+- axis: 7
+  servo_id: 6
+  fr3_sign: 1
+  rad_per_unit: 0.002356194490192345
+  zero_raw: null
+  calibration_status: unconfirmed
+gripper:
+  servo_id: 7
+  calibration_status: unconfirmed

@@ -1,0 +1,15 @@
+U-Arm FR3 Teleoperation
+
+Includes FR3 / Franka Hand model geometry derived from franka_description,
+Copyright 2023 Franka Robotics GmbH, Apache-2.0.
+https://github.com/frankarobotics/franka_description
+Revision: 566ba44abc48be2fca16050c406562e22f85793b
+The URDF was generated and adjusted for MuJoCo; mesh paths were made relative.
+
+patches/franka_gripper_fake.patch modifies franka_ros2, including files
+Copyright 2024 Franka Robotics GmbH, Apache-2.0.
+https://github.com/frankarobotics/franka_ros2
+Base revision: dffd70ef838656b5ded3b8e460cc58d699d929f8
+
+Concepts and servo protocol informed by LeRobot-Anything-U-Arm,
+https://github.com/MINT-SJTU/LeRobot-Anything-U-Arm (Apache-2.0).

@@ -1,0 +1,5 @@
+<library path="uarm_fr3_follow_controller">
+  <class name="uarm_fr3_follow_controller/RelativeFollower" type="uarm_fr3_follow_controller::RelativeFollower" base_class_type="controller_interface::ControllerInterface">
+    <description>Experimental joint follower. Fake tests are not authorization to run a real robot.</description>
+  </class>
+</library>

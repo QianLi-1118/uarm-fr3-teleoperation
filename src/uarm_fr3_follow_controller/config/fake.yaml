@@ -1,0 +1,8 @@
+/**:
+  controller_manager:
+    ros__parameters:
+      update_rate: 1000
+      uarm_follower:
+        type: uarm_fr3_follow_controller/RelativeFollower
+      joint_state_broadcaster:
+        type: joint_state_broadcaster/JointStateBroadcaster
